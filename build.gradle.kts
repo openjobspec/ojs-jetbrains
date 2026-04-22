@@ -25,13 +25,11 @@ tasks {
         sinceBuild.set("241")
         untilBuild.set("243.*")
         pluginDescription.set("""
-            <p>Open Job Spec plugin for JetBrains IDEs.</p>
-            <ul>
-              <li><b>Replay Studio</b> — Step-through debugging of recorded job executions</li>
-              <li><b>Job Type Completion</b> — IntelliSense for OJS job types</li>
-              <li><b>Queue Explorer</b> — Live queue monitoring in the tool window</li>
-            </ul>
+            <p>Experimental OJS Labs prototype for JetBrains IDEs.</p>
+            <p>The current source contains a Replay Studio action stub that
+            displays the URL a future embedded viewer would open. Embedded
+            replay, job completion, and queue exploration are not implemented.</p>
         """.trimIndent())
-        changeNotes.set("Initial M6 P1 prototype release.")
+        changeNotes.set("M6 P1 experimental source stub; no stable API or support commitment.")
     }
 }
